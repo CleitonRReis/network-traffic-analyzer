@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+data/
+*.db
+*.pcap
+*.log
+.env
+.vscode/
+.idea/
+*.swp
+.DS_Store
+test_setup.py
